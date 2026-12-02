@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.hallmark/render/
+/.zcode/
+/gui-test-screenshots/
+/po-trebovaniyu-contest.zip

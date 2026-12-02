@@ -1,0 +1,17 @@
+{
+  "name": "po-trebovaniyu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Кооперативный зимний хоррор в трамвае на 1–4 игроков",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "test:realtime": "node qa/realtime.js"
+  },
+  "dependencies": {
+    "three": "0.181.2",
+    "ws": "8.21.0"
+  }
+}
